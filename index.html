@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Loading…</title>
+  <meta name="description" content="" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <a href="#home" class="logo" data-logo></a>
+    <nav class="nav" id="nav">
+      <a href="#categories">Shop</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+  </header>
+
+  <main>
+    <!-- HERO: color-changing product showcase -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="eyebrow" id="heroEyebrow"></p>
+        <h1 id="heroTitle"></h1>
+        <p class="sub" id="heroSub"></p>
+        <a href="#products" class="btn btn-light" id="heroBtn"></a>
+      </div>
+
+      <div class="hero-stage" aria-live="polite">
+        <div class="hero-product" id="heroProduct"></div>
+        <div class="hero-shadow"></div>
+      </div>
+
+      <aside class="hero-info">
+        <p class="hero-name" id="heroName"></p>
+        <p class="hero-price"><span id="heroPrice"></span> <s id="heroOld"></s></p>
+        <p class="hero-label">Choose your size</p>
+        <div class="sizes" id="sizes">
+          <button class="size active">S</button>
+          <button class="size">M</button>
+          <button class="size">L</button>
+        </div>
+        <div class="dots" id="dots"></div>
+      </aside>
+
+      <button class="hero-next" id="heroNext" aria-label="Next color">
+        <span class="hero-next-img" id="heroNextImg"></span>
+        <small>Next</small>
+      </button>
+
+      <p class="hero-tag" id="heroTag"></p>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section" id="categories">
+      <h2>Shop by Category</h2>
+      <div class="cat-grid">
+        <a href="#products" class="cat cat-tshirts" data-filter="tshirts"><span>T-Shirts</span></a>
+        <a href="#products" class="cat cat-jeans" data-filter="jeans"><span>Jeans</span></a>
+        <a href="#products" class="cat cat-jackets" data-filter="jackets"><span>Jackets</span></a>
+        <a href="#products" class="cat cat-accessories" data-filter="accessories"><span>Accessories</span></a>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="section alt" id="products">
+      <h2>Featured Products</h2>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="tshirts">T-Shirts</button>
+        <button class="filter" data-filter="jeans">Jeans</button>
+        <button class="filter" data-filter="jackets">Jackets</button>
+        <button class="filter" data-filter="accessories">Accessories</button>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="about">
+        <h2 id="aboutTitle"></h2>
+        <p id="aboutText"></p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section alt" id="contact">
+      <h2>Contact Us</h2>
+      <form class="contact-form" id="contactForm" method="POST">
+        <input type="text" name="name" placeholder="Your name" required />
+        <input type="email" name="email" placeholder="Your email" required />
+        <textarea name="message" rows="5" placeholder="Your message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="logo" data-logo></p>
+    <p id="footLinks"></p>
+    <small>© <span id="year"></span> <span id="footName"></span>. All rights reserved.</small>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
